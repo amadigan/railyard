@@ -1,0 +1,5 @@
+local/
+test-build/
+dist/
+.vscode/launch.json
+.DS_Store

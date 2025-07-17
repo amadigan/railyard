@@ -1,0 +1,16 @@
+{
+  "gopls": {
+    "env": {
+      "CGO_ENABLED": "1",
+    }
+  },
+  "terminal.integrated.env.linux": {
+    "CGO_ENABLED": "1"
+  },
+  "go.testFlags": ["-timeout=5s"],
+  "extensions.ignoreRecommendations": true,
+  "go.buildTags": "prod",
+  "go.survey.prompt": false,
+  "go.showWelcome": false,
+  "go.lintTool": "golangci-lint",
+}
