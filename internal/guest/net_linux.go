@@ -91,6 +91,7 @@ func RequestDHCP(ctx context.Context, iface *net.Interface) (net.IP, error) {
 	if err != nil {
 		return nil, err
 	}
+	defer client.Close()
 
 	lease, err := client.Request(ctx, func(d *dhcpv4.DHCPv4) {
 		d.Options.Update(dhcpv4.OptIPAddressLeaseTime(24 * time.Hour))
